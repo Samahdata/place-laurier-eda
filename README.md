@@ -8,7 +8,7 @@ An analysis of the Place Laurier marketplace for an investment committee: a data
 
 | File | What it is |
 |---|---|
-| `00_student_template.ipynb` | The analysis notebook (run it top to bottom) |
+| `notebooks/00_student_template.ipynb` | The analysis notebook (run it top to bottom) |
 | `src/data_access.py` | Helper functions `load_tables()` and `sql()` used by the notebook |
 | `sql/schema.sql` | Table definitions for the Postgres (Neon) schema `laurier_raw` |
 | `Place Laurier executive summary.pdf` / `.docx` | One-page summary for the committee |
